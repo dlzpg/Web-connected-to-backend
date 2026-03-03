@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width-device-width, initial-scale1.0">
+    <link rel="stylesheet" href="/css/mostrarItems.css">
+    <link rel="stylesheet" href="/css/formulario.css">    
+    <link rel="stylesheet" href="/css/header-foter.css">
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/5847/5847484.png" type="image/x-icon">
+    <title>Registrarse</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Steem</div>
+            <div class="button-container">
+                <a href="/home">Inicio</a>
+                <a href="/todosJuegos">Juegos</a>
+                <a href="/todasComapañias">Noticias</a>
+                <div id="iniciar_sesion">
+                    <a href="/iniciosesion">Iniciar sesion</a>
+                </div>
+            </div>
+        </div>
+    </header>   
+    <main>
+        <div class="boxFormulario">
+            <div class="container">
+                <form id="registroForm" action="/crearusuario" method="post">
+                    <h2>Registro</h2>
+                    <!-- input boxes-->
+                    <div class="content">
+                        <div class="input-box">
+                            <label for="name">Nombre</label>
+                            <input type="text" placeholder="Introduzca el Nombre" name="name" required>
+                        </div>
+                        <div class="input-box">
+                            <label for="name">Username</label>
+                            <input type="text" placeholder="Introduzca nombre de usuario" name="userName" required>
+                        </div>
+                        <div class="input-box">
+                            <label for="name">Contraseña</label>
+                            <input type="password" placeholder="Introduzca la contraseña" name="password" required>
+                        </div>
+                        <div class="input-box">
+                            <label for="name">Email</label>
+                            <input type="email" placeholder="Introduzca el correo" name="email" required>
+                        </div>
+                        <div class="input-box">
+                            <label for="name">Género preferido</label>
+                            <select class="checkB" name="genre">
+                                <option value="accion">Acción</option>
+                                <option value="aventura">Aventura</option>
+                                <option value="carreras">Carreras</option>
+                                <option value="deportes">Deportes</option>
+                                <option value="disparos">Disparos (Shooter)</option>
+                                <option value="estrategia">Estrategia</option>
+                                <option value="rpg">RPG (Rol-Playing Game)</option>
+                                <option value="plataforma">Plataforma</option>
+                                <option value="puzzle">Puzzle</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="button-box">
+                        <button id="boton" type="submit">Registrarse</button>
+                    </div>
+
+                    <div style="text-align:center;">
+                        <a href="/iniciarSesion">Iniciar sesión</a>
+                    </div>
+                    
+                    <script src="/javascript/anim.js"></script>
+                </form>
+                <script src="/javascript/verificacion.js"></script>
+            </div> 
+        </div>     
+    </main>
+    <footer>
+        <div class="pie">
+            <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                <a href="https://www.x.com" target="_blank">Twitter</a>
+                <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+            </div>
+            <div class="extra-info">
+                <p>© 2024</p>
+                <p>Términos y Condiciones</p>
+                <p>Política de Privacidad</p>
+            </div>
+        </div>
+    </footer>
+    <script src="/javascript/iniciarSesion.js"></script>
+</body>  

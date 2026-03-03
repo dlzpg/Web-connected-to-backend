@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    font-family: math;
+}
+.slider-container {
+    max-width: 1200px;
+    margin: 20px auto;
+}
+.slider {
+    width: 80%;
+    margin: auto;
+}
+.slider p{
+    text-decoration: none;
+    color: #080808;
+    font-size: 20px;
+}
+.slider a{
+    text-decoration: none;
+    color: #080808;
+    font-size: 20px;
+}
+
+.slider img {
+    width: 100px;
+    height: 200px;
+    border-radius: 5px;
+}
+
+.slider-container1 {
+    width: 45%;
+    margin: auto;
+}
+
+.slider1 {
+    width: 100%;
+}
+
+.slider1 img {
+    width: auto;
+    height: 400px;
+}
+.slider1 p{
+    text-align:center;
+    font-family: math;
+}
+.slider1 a{
+    text-decoration: none;
+    color: #080808;
+    font-size: 20px;
+}
+
+.section {
+    padding: 20px 0;
+    background-color: #eeeeee;
+}
+
+h2 {
+    text-align: center;
+}
+.view-all-button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #080808;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    width: 200px;
+}
+
+.slider img {
+    width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.slider1 img {
+    width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-align: center;
+}

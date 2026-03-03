@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/estiloEditar.css">
+
+    <link rel="stylesheet" href="/css/header-foter.css">
+    <title>Noticia</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Steem</div>
+            <div class="button-container">
+                <a href="/home">Inicio</a>
+                <a href="/todosJuegos">Juegos</a>
+                <a href="/noticias">Noticias</a>
+                <div id="iniciar_sesion">
+                    <a href="/inicioSesion">Iniciar sesion</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="contenedor">
+        <img class="poster" src="{{ new.photo }}">
+        <form id="formulario" action="/actualizarnoticia/{{new.id}}" method="post" onsubmit="return validarFecha()">
+            <div class="content">
+                <div class="input-box">
+                    <label for="name">Título</label>
+                    <input name="title"type="text" value="{{new.title}}" required>
+                </div>
+                <div class="input-box">
+                    <label for="date">Año</label>
+                    <input type="date" value="{{new.year}}" name="year" id=fecha required>
+                </div>
+                <div class="input-box">
+                    <label for="name">Juego</label>
+                    <input type="text" value="{{new.game}}" name="game" required>
+                </div>
+                <div class="input-box">
+                    <label for="name">Compañia</label>
+                    <input type="text" value="{{new.company}}" name="company" required>
+                </div>
+                <div class="input-box">
+                    <label for="name">Imagen</label>
+                    <input type="text" value="{{new.photo}}" name="photo" required>
+                </div>
+        
+                <div class="input-box">
+                    <label for="desc">Descripción</label>
+                    <textarea name="content" rows="4" cols="50" required>{{new.content}}</textarea>
+                </div>
+            </div>
+
+            <div class="button-container" id="actualizarNoticia">
+
+            </div>
+
+            <div class="button-delete" id="borrarNoticia">
+                                 
+            </div>
+            
+            <script src="/javascript/anim.js"></script>
+            <script>
+                function validarFecha() {
+                  var fechaInput = document.getElementById("fecha").value;
+                  var fechaSeleccionada = new Date(fechaInput);
+                  var fechaActual = new Date();
+            
+                  if (fechaSeleccionada > fechaActual) {
+                    alert("¡La fecha seleccionada no puede ser un día futuro!");
+                    return false;
+                  }
+                  return true;
+                }
+            </script>
+        </form>    
+    </div>   
+    
+    <footer>
+        <div class="pie">
+            <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                <a href="https://www.x.com" target="_blank">Twitter</a>
+                <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+            </div>
+            <div class="extra-info">
+                <p>© 2024</p>
+                <p>Términos y Condiciones</p>
+                <p>Política de Privacidad</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/javascript/iniciarSesion.js"></script>  
+</body>  
+</html>

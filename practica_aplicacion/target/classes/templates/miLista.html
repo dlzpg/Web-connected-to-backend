@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>miLista</title>
+    <link rel="stylesheet" href="/css/mostrarItems.css">
+    <link rel="stylesheet" href="/css/header-foter.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Steem</div>
+            <div class="button-container">
+                <a href="/home">Inicio</a>
+                <a href="/todosJuegos">Juegos</a>
+                <a href="/noticias">Noticias</a>
+                <div id="iniciar_sesion">
+                    <a href="/inicioSesion">Iniciar sesion</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <div>
+        <h2>Tu lista de juegos</h2>
+        <div class="menuBuscar">
+            <input type="text" class="buscador" id="buscadorJuegos" placeholder="Buscar juego...">
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="slider-container">
+            {{#juegos}}
+            <div class="slider">
+                <a class="mostrador" href="/miLista/{{mail}}/juego/{{id}}"><img src="{{image}}" onerror="this.onerror=null; this.src='/Imagenes/gameover.png';"><p>{{title}}</p></a>
+            </div>
+            {{/juegos}}
+        </div>
+        <script src="/javascript/buscador.js"></script>
+    </div>
+
+    <footer>         
+        <div class="pie">             
+            <div class="social-links">                 
+                <a href="https://www.facebook.com/" target="_blank">Facebook</a>                 
+                <a href="https://www.x.com/" target="_blank">Twitter</a>                 
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>                 
+                <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>             
+            </div>             
+            <div class="extra-info">                 
+                <p>© 2024</p>                 
+                <p>Términos y Condiciones</p>                 
+                <p>Política de Privacidad</p>             
+            </div>         
+        </div>     
+    </footer>
+
+    <script src="/javascript/iniciarSesion.js"></script>
+    
+</body>
+</html>

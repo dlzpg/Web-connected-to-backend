@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias de Juegos</title>
+    <link rel="stylesheet" href="/css/mostrarNoticias.css">
+    <link rel="stylesheet" href="/css/header-foter.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">Steem</div>
+            <div class="button-container">
+                <a href="/home">Inicio</a>
+                <a href="/todosJuegos">Juegos</a>
+                <a href="/noticias">Noticias</a>
+                <div id="iniciar_sesion">
+                    <a href="/iniciarSesion">Iniciar sesion</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div>
+        <h2>Conoce todas las novedades del sector</h2>
+    </div>
+
+    <div class="menuBuscar">
+        <input type="text" class="buscador" id="buscadorNoticias" placeholder="Buscar noticia...">
+    </div>
+
+    <div id="noticiaNueva">
+        
+    </div>
+
+    <div class="panel-noticias"> 
+        {{#noticia}}
+        <div class="noticia">
+            <a class="mostrador" href="/noticias/{{id}}">
+                <img src="{{photo}}" onerror="this.onerror=null; this.src='/Imagenes/gameover.png';">
+                <div class="infoNoticia">
+                    <h3>{{title}}</h3>
+                    <p>Fecha: {{year}}</p>
+                    <p>Creador: {{user.userName}}</p>
+                </div>    
+            </a>
+        </div>
+        {{/noticia}}
+    </div>
+    
+    <script src="/javascript/buscador.js"></script>
+    <script src="/javascript/panelNoticias.js"></script>
+    
+    <footer>
+        <div class="pie">
+            <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                <a href="https://www.x.com" target="_blank">Twitter</a>
+                <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+            </div>
+            <div class="extra-info">
+                <p>© 2024</p>
+                <p>Términos y Condiciones</p>
+                <p>Política de Privacidad</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/javascript/iniciarSesion.js"></script>
+    
+</body>
+</html>

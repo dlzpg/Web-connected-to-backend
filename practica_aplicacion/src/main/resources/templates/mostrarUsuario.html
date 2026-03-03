@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/estiloEditar.css">
+    <link rel="stylesheet" href="/css/header-foter.css">
+    <title>Usuario</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Steem</div>
+            <div class="button-container">
+                <a href="/home">Inicio</a>
+                <a href="/todosJuegos">Juegos</a>
+                <a href="/noticias">Noticias</a>
+                <div id="iniciar_sesion">
+                    <a href="/inicioSesion">Iniciar sesion</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="contenedor">
+        <form id="displayUsuario" action="/actualizarusuario/{{usuario.id}}" method="post">
+            <div class="content">
+                <div class="input-box">
+                    <label for="name">Nombre</label>
+                    <input type="text" value="{{ usuario.name }}" name="name" required>
+                </div>
+                <div class="input-box">
+                    <label for="apodo">Apodo usuario</label>
+                    <input type="text" value="{{ usuario.userName }}" name="userName" required>
+                </div>
+                <div class="input-box">
+                    <label for="contra">Contraseña</label>
+                    <input type="password" value="{{ usuario.password }}" name="password" required>
+                </div>
+                <div class="input-box">
+                    <label for="email">Email</label>
+                    <input type="text" value="{{ usuario.email }}" name="email" readonly>
+                </div>
+                <div class="input-box">
+                    <label for="gen">Género favorito</label>
+                    <input type="text" value="{{ usuario.genre }}" name="genre" required>
+                </div>
+    
+            </div>
+            <div class="button-container">
+                <button id = "botonActualizarU" type="submit">Actualizar</button>
+            </div>
+
+            <div class="button-delete" >
+                <a id = "botonBorrarU" href="/cerrarSesion">Cerrar sesion</a>
+            </div>
+
+            <div class="button-delete" >
+                <a id = "botonBorraru" href="/deleteusuario/{{usuario.id}}">Borrar cuenta</a>
+            </div>
+            <script src="/javascript/anim.js"></script>
+        </form>   
+    </div>
+
+    <footer>
+        <div class="pie">
+            <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                <a href="https://www.x.com" target="_blank">Twitter</a>
+                <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+            </div>
+            <div class="extra-info">
+                <p>© 2024</p>
+                <p>Términos y Condiciones</p>
+                <p>Política de Privacidad</p>
+            </div>
+        </div>
+    </footer> 
+    <script src="/javascript/iniciarSesion.js"></script>    
+</body>  
+</html>

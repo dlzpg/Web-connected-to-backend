@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/estiloEditar.css">
+    <link rel="stylesheet" href="/css/formulario.css">
+    <link rel="stylesheet" href="/css/header-foter.css">
+    <title>Juego</title>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">Steem</div>
+            <div class="button-container">
+                <a href="/home">Inicio</a>
+                <a href="/todosJuegos">Juegos</a>
+                <a href="/noticias">Noticias</a>
+                <div id="iniciar_sesion">
+                    <a href="/inicioSesion">Iniciar sesion</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="contenedor">
+        <img class="poster" src="{{ game.image }}">
+        <form id="displayJuego" action="/actualizarjuego/{{id}}" method="post" onsubmit="return validarFecha()">
+            <div class="content">
+                <div class="input-box">
+                    <label for="name">Juego</label>
+                    <input type="text" value="{{ game.title }}" name="title" required>
+                </div>
+                <div class="input-box">
+                    <label for="date">Fecha de Salida</label>
+                    <input type="date" value="{{ game.year }}" name="year" id="fecha" required>
+                </div>
+                <div class="input-box">
+                    <label for="name">Imagen del juego</label>
+                    <input type="text" value="{{ game.image }}" name="image" required>
+                </div>
+                <div class="input-box">
+                    <label for="name">Compañia</label>
+                    <input type="text" value="{{ game.company }}" name="company" required>
+                </div>
+                <div class="input-box">
+                    <label for="name">Género</label>
+                        <select class="checkB" name="genre">
+                            <option value="accion">Acción</option>
+                            <option value="aventura">Aventura</option>
+                            <option value="carreras">Carreras</option>
+                            <option value="suspense">Suspense</option>
+                            <option value="deportes">Deportes</option>
+                            <option value="disparos">Disparos (Shooter)</option>
+                            <option value="estrategia">Estrategia</option>
+                            <option value="rpg">RPG (Rol-Playing Game)</option>
+                            <option value="plataforma">Plataforma</option>
+                            <option value="miedo">Miedo</option>
+                            <option value="puzzle">Puzzle</option>
+                        </select>
+                </div>
+                <div class="input-box">
+                    <label for="descripcion">Descripción</label>
+                    <textarea name="description" rows="4" cols="50" required>{{ game.description }}</textarea>
+                </div>
+    
+            </div>
+
+            <div id="boton-anadir" data-id="{{id}}" class="button-update">
+                
+            </div>
+
+            <div class="button-container" id="botonActualizar">
+
+            </div>
+
+            <div class="button-delete" id="botonBorrar">
+                                 
+            </div>
+
+            <script src="/javascript/anim.js"></script>
+            <script>
+                function validarFecha() {
+                  var fechaInput = document.getElementById("fecha").value;
+                  var fechaSeleccionada = new Date(fechaInput);
+                  var fechaActual = new Date();
+            
+                  if (fechaSeleccionada > fechaActual) {
+                    alert("¡La fecha seleccionada no puede ser un día futuro!");
+                    return false;
+                  }
+                  return true;
+                }
+            </script>
+        </form>   
+    </div>
+    
+    <footer>
+        <div class="pie">
+            <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                <a href="https://www.x.com" target="_blank">Twitter</a>
+                <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+            </div>
+            <div class="extra-info">
+                <p>© 2024</p>
+                <p>Términos y Condiciones</p>
+                <p>Política de Privacidad</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/javascript/iniciarSesion.js"></script>     
+</body>  
+</html>

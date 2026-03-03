@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEEM</title>
+    <link rel="stylesheet" href="/css/estiloPrincipal.css">
+    <link rel="stylesheet" href="/css/header-foter.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Steem</div>
+            <div class="button-container">
+                <a href="/home">Inicio</a>
+                <a href="/todosJuegos">Juegos</a>
+                <a href="/noticias">Noticias</a>
+                <div id="iniciar_sesion">
+                    <a href="/iniciarSesion">Iniciar sesion</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="slider-container1">
+        <h2>Novedades de Juegos</h2>
+        <div class="slider1">
+            {{#gamesN}}
+                <a href="/juegos/{{id}}"><img src="{{image}}" onerror="this.onerror=null; this.src='/Imagenes/gameover.png';"><p>{{title}}</p></a>
+            {{/gamesN}}
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Accion</h2>
+        <div class="container">
+            <div class="slider-container">
+                <div class="slider">
+                    {{#gamesA}}
+                    <a href="/juegos/{{id}}"><img src="{{image}}" onerror="this.onerror=null; this.src='/Imagenes/gameover.png';"><p>{{title}}</p></a>
+                    {{/gamesA}}
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section">
+        <h2>Suspense</h2>
+        <div class="container">
+            <div class="slider-container">
+                <div class="slider">
+                    {{#gamesS}}
+                    <a href="/juegos/{{id}}"><img src="{{image}}" onerror="this.onerror=null; this.src='/Imagenes/gameover.png';"><p>{{title}}</p></a>
+                    {{/gamesS}}
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Miedo</h2>
+        <div class="container">
+            <div class="slider-container">
+                <div class="slider">
+                    {{#gamesM}}
+                    <a href="/juegos/{{id}}"><img src="{{image}}" onerror="this.onerror=null; this.src='/Imagenes/gameover.png';"><p>{{title}}</p></a>
+                    {{/gamesM}}
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="/todosJuegos" class="view-all-button">Ver Todos</a>
+
+    <footer>
+        <div class="pie">
+            <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                <a href="https://www.x.com" target="_blank">Twitter</a>
+                <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+            </div>
+            <div class="extra-info">
+                <p>© 2024</p>
+                <p>Términos y Condiciones</p>
+                <p>Política de Privacidad</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="/javascript/slider.js"></script>
+    <script src="/javascript/iniciarSesion.js"></script>
+</body>
+</html>

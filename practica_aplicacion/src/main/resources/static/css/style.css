@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    background: #00bf8f;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #01362a, #18dfad);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #01362a, #18dfad); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+header{
+    right: none;
+    left: none;
+    z-index: 1000;
+    width: 100%;
+    display: flex;
+    padding: 2%;
+    justify-content: right;
+}
+a img{
+    margin:1%;
+    width: 100px;
+    height: auto;
+    display: flex;
+    position:absolute;
+}
+nav{
+    display: flex;
+}
+nav a{
+    color: rgb(33, 33, 33);
+    margin-left: 60px;
+    font-size: 15px;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    transition: all .55s ease;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+hr{
+    height: 5px;
+    margin-left: 20px;
+    margin-right: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color:rgb(27, 19, 19);
+}
+main{
+    margin-top: 40px;
+}
+main h2{
+    margin-left: 4%;
+    margin-right: 4%;
+}
+.titulo{
+    margin-left:5%;
+}
+.display{
+    margin-left: 4%;
+    margin-right: 4%;
+    margin-bottom: 60px;
+    margin-top: 5px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.fondoJuego{
+    background-image: url(../Imagenes/elden_ring.jpg);
+}
+.fondoCompania{
+    background-image: url(../Imagenes/edificios.png);
+}
+.fondos{
+    margin:10px;
+}
+.portada{
+    background-color: white;
+    border-radius: 15px;
+    width: 100px;
+    height: auto;
+}
+.nombre{
+    color: black;
+    margin-bottom: 10px;
+}
+main a{
+    background: white;
+    border-radius: 5px;
+}
+.titulo-boton{
+    display: flex ;
+    justify-content: space-between;
+}
+.boton_anadir{
+    text-align: center;
+    margin-right: 5%;
+    width: 7%;
+    padding: 10px;
+    font-size: 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(to left, #01362a, #0b3755);
+}
