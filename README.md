@@ -2,7 +2,7 @@
 
 This repository contains a full-stack web application developed with **Spring Boot**. The project manages a dynamic portal featuring **User accounts**, a **Game database**, and a **News system**, all connected through a central **REST API** and a persistent **Database**.
 
-Developed in collaboration with **[JFuB](https://github.com/JFuB)** and **[PabloGDL](https://github.com/PabloGDL)**.
+Developed in collaboration with **[JFuB](https://github.com/JorgeFuentesBarrio)** and **[PabloGDL](https://github.com/PabloGDL)**.
 
 ## 🚀 Project Overview
 
